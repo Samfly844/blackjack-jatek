@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack Játék</title>
+    <link rel="stylesheet" href="21.css">
+</head>
+<body>
+    <main class="game-container">
+        <h1>Blackjack</h1>
+        <div class="status" aria-live="polite">
+            <p id="status">Nyomd meg a "Új Játék" gombot a kezdéshez!</p>
+        </div>
+        <div class="cards">
+            <section class="player-area" aria-labelledby="player-heading">
+                <h2 id="player-heading">Játékos kártyái</h2>
+                <div id="player-cards" class="card-container"></div>
+                <p>Összesen: <span id="player-score">0</span></p>
+            </section>
+            <section class="dealer-area" aria-labelledby="dealer-heading">
+                <h2 id="dealer-heading">Osztó kártyái</h2>
+                <div id="dealer-cards" class="card-container"></div>
+                <p>Összesen: <span id="dealer-score">0</span></p>
+            </section>
+        </div>
+        <div class="controls">
+            <button id="hit" type="button">Húz</button>
+            <button id="stand" type="button">Megáll</button>
+            <button id="restart" type="button">Új Játék</button>
+        </div>
+        <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+    </main>
+    <script src="21.js"></script>
+</body>
+</html>
